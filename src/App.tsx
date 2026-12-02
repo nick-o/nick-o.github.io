@@ -1,6 +1,7 @@
 import './App.css'
 
 const clients = [
+  'Helaba',
   'Parloa',
   'PPRO',
   'Vaillant Group',
@@ -50,6 +51,9 @@ function App() {
           >
             GitHub
           </a>
+          <a href="/cv.pdf" download>
+            CV as PDF
+          </a>
           <a href="/cv.docx" className="cta" download>
             Download CV
           </a>
@@ -68,8 +72,8 @@ function App() {
       <section className="availability">
         <h2>Availability</h2>
         <p>
-          Currently engaged with Parloa via Equal Experts. Available for new
-          client work from 1 July 2026.
+          Currently working remotely for Helaba through Allegis and Questax
+          Experts. Available for new client work from 1 January 2027.
         </p>
         <p>
           To discuss work, get in touch at{' '}
